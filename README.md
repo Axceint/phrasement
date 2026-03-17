@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<h1>| PHRASEMENT |</h1>
+<hr>
+<h2>A creative text workspace with AI-powered transformation chains. Write, refine, and transform your content with precision.</h2>
+<hr>
+<h3>Deployed at- <a>https://phrasement.vercel.app</a></h3>
+<hr>
+<h1>Core Idea</h1>
 
-## Getting Started
+A workspace is not the product. The transformation pipeline is.
 
-First, run the development server:
+Writing is iterative: draft → modify → restructure → refine. Most tools treat these as separate, manual steps. This system treats them as composable operations.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Each transformation is a controlled function:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Input text
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+-> Defined intent (rewrite, summarize, expand, tone shift) hence Deterministic output constraint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+<strong>These functions can and should be chained.</strong>
 
-## Learn More
+<h2>Example flow -</h2>
+raw idea → expand → simplify → change tone → finalize
+The user does not rewrite manually. They design the chain.
 
-To learn more about Next.js, take a look at the following resources:
+The system shifts effort:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+from writing → to directing transformations
+from editing text → to configuring intent
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Precision comes from:
 
-## Deploy on Vercel
+explicit transformation steps
+predictable outputs
+repeatable pipelines
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<h2>Result:</h2> text production becomes structured, not exploratory.
